@@ -40,4 +40,10 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://eliseuangelos.github.io/privacidade.html</loc>
+  </url>
+  <url>
+    <loc>https://eliseuangelos.github.io/cookies.html</loc>
+  </url>
 </urlset>

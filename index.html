@@ -2,6 +2,8 @@
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://eliseuangelos.github.io; style-src 'self' 'unsafe-inline' https://eliseuangelos.github.io; img-src 'self' data: https://eliseuangelos.github.io; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Eliseu Fernandes Laurindo | Perfil Pessoal e Profissional</title>
 <meta name="description" content="Site pessoal e profissional de Eliseu Fernandes Laurindo: sobre, currículo, projetos, contatos e blogs.">
@@ -14,9 +16,7 @@
 <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
 <link rel="canonical" href="https://eliseuangelos.github.io/">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="assets/css/fonts.css">
 <link rel="stylesheet" href="assets/css/main.css">
 <link rel="stylesheet" href="https://eliseuangelos.github.io/day-night-experience/component/day-night.css">
 <script src="assets/js/theme.js"></script>
@@ -71,7 +71,7 @@
 
 <div id="loader" role="status">
  <div class="lbox">
-  <img src="assets/icons/brand-symbol.svg" width="56" height="56" alt="Brand Symbol">
+  <img src="assets/icons/brand-symbol.svg" width="56" height="56" alt="">
   <strong>CARREGANDO</strong>
   <div class="track" aria-hidden="true"><div id="bar"></div></div>
   <span id="pct" aria-hidden="true">0%</span>
@@ -81,7 +81,7 @@
 <header class="site-header">
  <div id="prog" aria-hidden="true"></div>
  <div class="wrap bar">
-  <a class="brand" href="#inicio"><img src="assets/icons/favicon.svg" width="32" height="32" alt="Fav Icon"><span>eliseu<span class="dot">.</span>angelos</span></a>
+  <a class="brand" href="#inicio"><img src="assets/icons/favicon.svg" width="32" height="32" alt=""><span>eliseu<span class="dot">.</span>angelos</span></a>
   <nav id="nav" aria-label="Principal">
    <ul>
     <li><a href="#inicio">Início</a></li>
@@ -317,7 +317,7 @@
     <svg class="ic big" viewBox="0 0 24 24" aria-hidden="true"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg>
     <h3>Alternador Dia e Noite</h3>
     <p>Efeito dia e noite. Um clique e a Terra gira: a luz atravessa o planeta e a página amanhece ou anoitece diante de você.</p>
-    <a class="btn" href="https://eliseuangelos.github.io/day-night-experience/" target="_blank" rel="noopener noreferrer">Acessar projeto<span class="sr"> Alternador Dia e Noite</span><svg class="ic" aria-hidden="true"><use href="#i-ext"/></svg></a>
+    <a class="btn" href="https://eliseuangelos.github.io/day-night-experience/" target="_blank" rel="noopener noreferrer">Acessar projeto<span class="sr"> Alternador Dia e Noite (abre em nova aba)</span><svg class="ic" aria-hidden="true"><use href="#i-ext"/></svg></a>
    </article>
    <article class="card rv">
     <svg class="ic big" viewBox="0 0 24 24" aria-hidden="true"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg>
@@ -377,12 +377,13 @@
 
 <footer>
  <div class="wrap foot">
-  <a class="brand" href="#inicio"><img src="assets/icons/favicon.svg" width="32" height="32" alt="Fav Icon"><span>eliseu<span class="dot">.</span>angelos</span></a>
+  <a class="brand" href="#inicio"><img src="assets/icons/favicon.svg" width="32" height="32" alt=""><span>eliseu<span class="dot">.</span>angelos</span></a>
   <ul class="soc">
    <li><a href="https://wa.me/5547984951813" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp de Eliseu (abre em nova aba)"><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg></a></li>
    <li><a href="https://linkedin.com/in/eliseu-fernandes-laurindo" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn de Eliseu (abre em nova aba)"><svg class="ic" aria-hidden="true"><use href="#i-in"/></svg></a></li>
    <li><a href="https://github.com/eliseuangelos" target="_blank" rel="noopener noreferrer" aria-label="GitHub de Eliseu (abre em nova aba)"><svg class="ic" aria-hidden="true"><use href="#i-gh"/></svg></a></li>
   </ul>
+  <nav class="legal" aria-label="Privacidade"><a href="privacidade.html">Política de Privacidade</a> <a href="cookies.html">Cookies e Armazenamento</a> <a href="mailto:eliseu.angelos@gmail.com?subject=Privacidade">Contato sobre privacidade</a></nav>
   <p class="copy">&copy; <span id="yr">2026</span> eliseu.angelos &mdash; Todos os direitos reservados &mdash; Este site foi atualizado em &quot;Novembro de 2026&quot;.</p>
   <p class="quotefoot"><span class="italic">&quot;Quanto mais aumenta nosso conhecimento, mais evidente fica nossa ignorância.&quot;</span><br />(John F. Kennedy)</p>
  </div>

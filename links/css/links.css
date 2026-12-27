@@ -102,3 +102,6 @@ main, .brand, h1 { animation: fade .7s ease backwards; }
   main, .brand, h1, .blessing { animation: none; }
   .card, .ico, .go { transition: none; }
 }
+
+.legal{width:100%;display:flex;flex-wrap:wrap;justify-content:center;gap:.25rem 1.25rem;font-size:.9rem}
+.legal a{display:inline-block;min-height:24px;text-decoration:underline}

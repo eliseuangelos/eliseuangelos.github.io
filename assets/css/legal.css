@@ -1,0 +1,7 @@
+.legal-doc{max-width:52rem;padding-block:2rem 3rem}
+.legal-doc h1{font-size:var(--fs-xl)}
+.legal-doc h2{font-size:var(--fs-lg);margin-top:2rem}
+.tw{overflow-x:auto}
+.tw table{border-collapse:collapse;min-width:36rem;width:100%;font-size:.9rem}
+.tw th,.tw td{border:1px solid var(--color-border);padding:.5rem;text-align:left;vertical-align:top}
+.tw caption{text-align:left;font-weight:600;padding:.5rem 0}

@@ -43,3 +43,6 @@ html.js #loader{display:flex}
 .track{height:4px;border-radius:2px;background:var(--color-surface-secondary);overflow:hidden}
 #bar{height:100%;width:0;background:linear-gradient(90deg,var(--color-accent),var(--color-accent-secondary))}
 #pct{display:block;margin-top:.5rem;font:500 .75rem var(--font-mono);color:var(--color-text-secondary)}
+
+.legal{width:100%;display:flex;flex-wrap:wrap;justify-content:center;gap:.25rem 1.25rem;font-size:.9rem}
+.legal a{display:inline-block;min-height:24px;text-decoration:underline}
