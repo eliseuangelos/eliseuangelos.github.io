@@ -2,12 +2,13 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://eliseuangelos.github.io; style-src 'self' 'unsafe-inline' https://eliseuangelos.github.io; img-src 'self' data: https://eliseuangelos.github.io; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#F4F7FB">
 <title>Cookies e Armazenamento | Eliseu Fernandes Laurindo</title>
-<link rel="canonical" href="https://eliseuangelos.github.io/cookies.html">
+<meta name="description" content="Saiba como o portal Eliseu Angelos utiliza cookies, armazenamento local e tecnologias necessárias ao funcionamento e à segurança do site.">
+<link rel="canonical" href="https://eliseuangelos.com.br/cookies">
 <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
 <script src="links/js/theme-init.js"></script>
 <link rel="stylesheet" href="assets/css/fonts.css">
@@ -19,18 +20,40 @@
 <header class="site-header"><div class="wrap bar"><a class="brand" href="./"><img src="assets/icons/favicon.svg" width="32" height="32" alt=""><span>eliseu<span class="dot">.</span>angelos</span></a></div></header>
 <main id="main" class="wrap legal-doc">
 <h1>Cookies e Armazenamento</h1>
-<p>Última atualização: 26 de dezembro de 2026.</p>
-<h2>Resumo</h2>
-<p>Este site não cria cookies próprios e não usa ferramentas de análise, publicidade ou rastreamento. Por isso não exibe banner de consentimento.</p>
-<h2>Inventário destas páginas</h2>
-<div class="tw" tabindex="0" role="region" aria-label="Mecanismos de armazenamento"><table><caption>Mecanismos de armazenamento</caption><thead><tr><th scope="col">Nome</th><th scope="col">Tipo</th><th scope="col">Finalidade</th><th scope="col">Categoria</th><th scope="col">Duração</th></tr></thead><tbody><tr><td><code>dn-theme</code></td><td>localStorage</td><td>Preferência de tema</td><td>Funcional, criado quando você troca o tema</td><td>Até alteração ou remoção</td></tr></tbody></table></div><p>Não foram encontrados sessionStorage, IndexedDB, Cache Storage ou Service Worker criados por estas páginas.</p>
-<h2>Outros projetos no mesmo endereço</h2>
-<p>Os projetos em eliseuangelos.github.io (jogos, geradores e demonstrações) compartilham a mesma origem no navegador e têm armazenamento próprio. O Caça-Palavras usa chaves como <code>ed-theme</code>, o Jogo da Memória guarda dados locais e o Sudoku usa Service Worker e Cache Storage. Eles não fizeram parte desta auditoria detalhada.</p>
-<h2>Serviços externos</h2>
-<p>A hospedagem (GitHub Pages) registra o IP por segurança. Links para WhatsApp, LinkedIn, GitHub e Blogger só contatam esses serviços quando você os acessa; eles podem usar cookies próprios.</p>
-<h2>Como apagar</h2>
-<p>Nas configurações do navegador, procure os dados do site eliseuangelos.github.io e apague-os. Isso também remove os dados dos outros projetos do mesmo endereço.</p>
+<p>Última atualização: 29 de dezembro de 2026.</p>
+
+<h2>1. Resumo</h2>
+<p>As páginas do portal não utilizam ferramentas próprias de análise de audiência, publicidade ou rastreamento. O código das páginas auditadas não define cookies próprios. A infraestrutura de hospedagem pode tratar informações técnicas necessárias à operação e à segurança do serviço, conforme as políticas da Cloudflare.</p>
+
+<h2>2. Armazenamento no navegador</h2>
+<div class="tw" tabindex="0" role="region" aria-label="Mecanismos de armazenamento">
+<table>
+<caption>Mecanismos de armazenamento identificados</caption>
+<thead><tr><th scope="col">Nome</th><th scope="col">Tipo</th><th scope="col">Finalidade</th><th scope="col">Categoria</th><th scope="col">Duração</th></tr></thead>
+<tbody>
+<tr><td><code>dn-theme</code></td><td>localStorage</td><td>Guardar a preferência de tema claro ou escuro</td><td>Funcional</td><td>Até alteração ou remoção pelo usuário</td></tr>
+</tbody>
+</table>
+</div>
+<p>A chave <code>dn-theme</code> é utilizada pelo recurso de alternância de tema. Ela não é um cookie: é uma informação armazenada localmente pelo navegador e associada à origem do portal.</p>
+<p>Na auditoria do código das páginas abrangidas, não identificamos uso próprio de sessionStorage, IndexedDB, Cache Storage ou Service Worker.</p>
+
+<h2>3. Páginas e projetos abrangidos</h2>
+<p>Esta auditoria abrange a página inicial, a página de links, as páginas de privacidade e cookies e o projeto QR Barcode, acessível em <a href="https://eliseuangelos.com.br/qr-barcode/">eliseuangelos.com.br/qr-barcode/</a>.</p>
+<p>O QR Barcode realiza a geração dos códigos no navegador. Na análise do código disponível, não identificamos mecanismos próprios de armazenamento persistente de dados do usuário nessa aplicação.</p>
+<p>Outros projetos publicados em <code>eliseuangelos.github.io</code> utilizam uma origem diferente. Por isso, seus dados de armazenamento no navegador não são compartilhados com <code>eliseuangelos.com.br</code>. Esses projetos possuem funcionamento e políticas próprios e não fazem parte desta auditoria.</p>
+
+<h2>4. Hospedagem e serviços externos</h2>
+<p>O portal é hospedado pela Cloudflare Pages. A infraestrutura da Cloudflare pode processar registros técnicos de acesso, incluindo endereços IP e informações necessárias à segurança, operação e desempenho da rede. Esses registros não correspondem ao armazenamento local descrito nesta página.</p>
+<p>Links para WhatsApp, LinkedIn, Gmail, GitHub e outros serviços externos somente direcionam você a esses fornecedores quando são acessados. A partir desse acesso, aplicam-se as políticas e tecnologias de cada serviço.</p>
+
+<h2>5. Como apagar os dados armazenados</h2>
+<p>Para apagar a preferência de tema, você pode limpar os dados de sites nas configurações do navegador ou remover especificamente o armazenamento local associado a <code>eliseuangelos.com.br</code>.</p>
+<p>A remoção dos dados locais do navegador não apaga eventuais registros técnicos mantidos pela infraestrutura de hospedagem nem informações que você tenha fornecido diretamente a serviços externos.</p>
+
+<h2>6. Atualizações</h2>
+<p>Esta página poderá ser atualizada quando houver mudanças nos recursos, no armazenamento utilizado ou nos serviços de hospedagem do portal.</p>
 </main>
-<footer><div class="wrap foot"><a href="./">Voltar ao início</a><nav class="legal" aria-label="Privacidade"><a href="privacidade.html">Política de Privacidade</a> <a href="cookies.html">Cookies e Armazenamento</a> <a href="mailto:eliseu.angelos@gmail.com?subject=Privacidade">Contato sobre privacidade</a></nav></div></footer>
+<footer><div class="wrap foot"><a href="./">Voltar ao início</a><nav class="legal" aria-label="Privacidade"><a href="/privacidade">Política de Privacidade</a> <a href="/cookies">Cookies e Armazenamento</a> <a href="mailto:eliseu.angelos@gmail.com?subject=Privacidade">Contato sobre privacidade</a></nav></div></footer>
 </body>
 </html>
