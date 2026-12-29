@@ -6,6 +6,11 @@
     <loc>https://eliseuangelos.com.br/</loc>
   </url>
 
+  <!-- Página de links -->
+  <url>
+    <loc>https://eliseuangelos.com.br/links</loc>
+  </url>
+
   <!-- Aplicações publicadas -->
   <url>
     <loc>https://eliseuangelos.com.br/qr-barcode/</loc>
@@ -13,11 +18,11 @@
 
   <!-- Documentos institucionais -->
   <url>
-    <loc>https://eliseuangelos.com.br/privacidade.html</loc>
+    <loc>https://eliseuangelos.com.br/privacidade</loc>
   </url>
 
   <url>
-    <loc>https://eliseuangelos.com.br/cookies.html</loc>
+    <loc>https://eliseuangelos.com.br/cookies</loc>
   </url>
 
 </urlset>

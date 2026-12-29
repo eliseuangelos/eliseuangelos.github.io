@@ -2,6 +2,8 @@
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],val=i=>$('#'+i).value;
 let mode='qr',logo=null,cur=null,touched=0,rid=0;
 const need=(c,m)=>{if(!c)throw new Error(m)};
+const brandLogo=$('.brand img');
+brandLogo?.addEventListener('error',()=>brandLogo.remove(),{once:true});
 const num=(i,a,b,d=a)=>{const n=parseFloat(val(i));return Math.min(b,Math.max(a,isNaN(n)?d:n))};
 const deb=(f,t=250)=>{let h;return(...a)=>{clearTimeout(h);h=setTimeout(()=>f(...a),t)}};
 const lum=h=>{const[r,g,b]=[1,3,5].map(i=>parseInt(h.substr(i,2),16)/255).map(c=>c<=.03928?c/12.92:((c+.055)/1.055)**2.4);return .2126*r+.7152*g+.0722*b};
